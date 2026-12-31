@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sammaynay Pharma | Bpair Absorbent Cotton - 100% Organic Surgical Grade</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pharma: {
+                            navy: '#0B2545',
+                            dark: '#07192F',
+                            cyan: '#0284C7',
+                            emerald: '#059669',
+                            green: '#10B981',
+                            light: '#F8FAFC',
+                            softGreen: '#ECFDF5'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col space-y-3 pointer-events-none"></div>
+
+    <!-- Top Announcement & Contact Bar -->
+    <div class="bg-pharma-dark text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-1 md:space-y-0">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center text-emerald-400 font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping mr-2"></span>
+                    Direct from Manufacturer • Kagal 5 Star MIDC, Kolhapur
+                </span>
+                <span class="hidden sm:inline-block text-slate-400">|</span>
+                <span class="hidden sm:flex items-center text-slate-300">
+                    <i class="fas fa-certificate text-emerald-400 mr-1.5"></i> 100% Organic & Chlorine Free
+                </span>
+            </div>
+            <div class="flex items-center space-x-5">
+                <a href="tel:+919627171111" class="hover:text-emerald-400 transition flex items-center">
+                    <i class="fas fa-phone-alt mr-1.5 text-emerald-400"></i> +91 9627171111
+                </a>
+                <a href="mailto:samaynay.india@gmail.com" class="hover:text-emerald-400 transition flex items-center">
+                    <i class="fas fa-envelope mr-1.5 text-emerald-400"></i> samaynay.india@gmail.com
+                </a>
+                <button id="btn-open-track" class="text-xs bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1 rounded-md border border-slate-700 transition flex items-center">
+                    <i class="fas fa-search-location mr-1.5 text-sky-400"></i> Track Order
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-pharma-navy to-emerald-600 flex items-center justify-center text-white shadow-md shadow-emerald-500/20 group-hover:scale-105 transition">
+                    <i class="fas fa-capsules text-2xl text-emerald-300"></i>
+                </div>
+                <div>
+                    <div class="text-xl font-extrabold tracking-tight text-pharma-navy" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                        Sammaynay <span class="text-xs tracking-widest uppercase font-semibold text-emerald-600 block sm:inline sm:ml-1">PHARMA</span>
+                    </div>
+                    <p class="text-[10px] text-slate-500 font-medium">Bpair Absorbent Cotton Division</p>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#about" class="hover:text-emerald-600 transition">About Bpair</a>
+                <a href="#features" class="hover:text-emerald-600 transition">Key Features</a>
+                <a href="#applications" class="hover:text-emerald-600 transition">Applications</a>
+                <a href="#ml-advisor" class="hover:text-emerald-600 transition flex items-center"><i class="fas fa-brain text-emerald-500 mr-1.5 text-xs"></i>AI Advisor</a>
+                <a href="#calculator" class="hover:text-emerald-600 transition">Bulk Calculator</a>
+                <a href="#verifier" class="hover:text-emerald-600 transition">Batch QC Check</a>
+                <a href="#contact" class="hover:text-emerald-600 transition">Contact & B2B</a>
+            </nav>
+
+            <!-- CTA Actions -->
+            <div class="flex items-center space-x-3">
+                <a href="/admin" class="hidden sm:flex items-center text-xs font-semibold text-slate-500 hover:text-pharma-navy px-3 py-2 rounded-lg hover:bg-slate-100 transition">
+                    <i class="fas fa-user-shield mr-1.5"></i> Admin Portal
+                </a>
+                <button class="btn-open-sample btn-glow bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-emerald-600/30 transition flex items-center">
+                    <i class="fas fa-gift mr-2 text-emerald-200"></i> Free Sample Kit
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Packaging 3D Visualizer -->
+    <section class="relative overflow-hidden pt-12 pb-20 wave-hero-bg text-white">
+        <!-- Subtle Pattern Overlay -->
+        <div class="absolute inset-0 opacity-10 pattern-bg pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Hero Text -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-emerald-500/20 border border-emerald-400/30 px-3.5 py-1.5 rounded-full text-xs font-semibold text-emerald-300">
+                        <i class="fas fa-leaf text-emerald-400"></i>
+                        <span>100% Certified Organic Natural Cotton Fibers</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                        Precision Medical Care with <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-sky-300">Bpair Absorbent Cotton</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-200 font-normal leading-relaxed max-w-2xl">
+                        Engineered through a fully automated, untouched hygienic process. Delivering <strong class="text-white">Thin & Even Layering</strong>, <strong class="text-white">Feather Soft Touch</strong>, and <strong class="text-white">Super Absorbency</strong> for premier clinical, surgical, baby care, and personal hygiene standards.
+                    </p>
+
+                    <!-- Feature Pills -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-3 rounded-xl text-center">
+                            <i class="fas fa-layer-group text-emerald-400 text-lg mb-1 block"></i>
+                            <span class="text-xs font-semibold">Thin & Even Layer</span>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-3 rounded-xl text-center">
+                            <i class="fas fa-tint text-sky-400 text-lg mb-1 block"></i>
+                            <span class="text-xs font-semibold">Super Absorbency</span>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-3 rounded-xl text-center">
+                            <i class="fas fa-shield-virus text-emerald-400 text-lg mb-1 block"></i>
+                            <span class="text-xs font-semibold">Chlorine & Lint Free</span>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-md border border-white/10 p-3 rounded-xl text-center">
+                            <i class="fas fa-heart text-rose-400 text-lg mb-1 block"></i>
+                            <span class="text-xs font-semibold">Skin-Friendly</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-3 sm:space-y-0 sm:space-x-4 pt-4">
+                        <button class="btn-open-sample w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-pharma-dark font-extrabold px-8 py-4 rounded-xl shadow-xl shadow-emerald-500/20 transition flex items-center justify-center text-sm">
+                            <i class="fas fa-box-open mr-2 text-base"></i> Order Free Institutional Sample
+                        </button>
+                        <a href="#calculator" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-7 py-4 rounded-xl backdrop-blur-sm transition flex items-center justify-center text-sm">
+                            <i class="fas fa-calculator mr-2 text-emerald-400"></i> Wholesale Pricing Calculator
+                        </a>
+                    </div>
+
+                    <!-- Direct Manufacturer Info snippet -->
+                    <div class="pt-4 flex items-center justify-center lg:justify-start space-x-6 text-xs text-slate-300">
+                        <span><i class="fas fa-industry text-emerald-400 mr-1.5"></i> Manufactured by <strong>Sammaynay Pharma Pvt Ltd</strong></span>
+                        <span><i class="fas fa-map-marker-alt text-rose-400 mr-1.5"></i> Kolhapur, Maharashtra</span>
+                    </div>
+                </div>
+
+                <!-- Right Packaging Card Visualizer (Faithful to design) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="package-card relative w-full max-w-md bg-white rounded-3xl p-6 text-slate-800 shadow-2xl border-4 border-white/20">
+                        
+                        <!-- Top Wave & Logo Header of Packaging -->
+                        <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-pharma-navy to-slate-900 text-white p-5 mb-5 shadow-md">
+                            <div class="absolute -right-8 -top-8 w-28 h-28 bg-emerald-500/20 rounded-full blur-xl"></div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h3 class="text-lg font-bold tracking-tight text-white flex items-center">
+                                        Sammaynay
+                                        <span class="text-[10px] font-semibold tracking-widest text-emerald-400 ml-1.5 uppercase">PHARMA</span>
+                                    </h3>
+                                    <p class="text-[11px] text-slate-300">Kagal 5 Star MIDC Manufacturing</p>
+                                </div>
+                                <div class="w-10 h-10 rounded-xl bg-emerald-500 flex items-center justify-center font-bold text-white shadow-inner">
+                                    <i class="fas fa-seedling"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Brand Title & Green Badge -->
+                        <div class="text-center my-3">
+                            <h2 class="text-4xl font-extrabold tracking-tight text-pharma-navy" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                                Bpair
+                            </h2>
+                            <div class="inline-block bg-emerald-600 text-white font-black text-xs px-4 py-1.5 rounded-md tracking-wider uppercase shadow-sm mt-1">
+                                ABSORBENT COTTON ROLL
+                            </div>
+                        </div>
+
+                        <!-- 4 Highlights Box with Clean Checkmarks -->
+                        <div class="grid grid-cols-2 gap-2.5 my-4 bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
+                            <div class="flex items-center space-x-2 text-xs font-semibold text-slate-700">
+                                <i class="fas fa-check-circle text-emerald-600"></i>
+                                <span>Thin & Even Layer</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-xs font-semibold text-slate-700">
+                                <i class="fas fa-check-circle text-emerald-600"></i>
+                                <span>Skin-Friendly</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-xs font-semibold text-slate-700">
+                                <i class="fas fa-check-circle text-emerald-600"></i>
+                                <span>Good Absorbency</span>
+                            </div>
+                            <div class="flex items-center space-x-2 text-xs font-semibold text-slate-700">
+                                <i class="fas fa-check-circle text-emerald-600"></i>
+                                <span>Smooth Texture</span>
+                            </div>
+                        </div>
+
+                        <!-- 100% Organic Badge & Manufacturer Stamp -->
+                        <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-10 h-10 rounded-full border-2 border-emerald-600 flex items-center justify-center text-emerald-700 font-extrabold text-[9px] text-center leading-none p-1">
+                                    100%<br>ORGANIC
+                                </div>
+                                <div class="text-[10px] text-slate-500">
+                                    <span class="font-bold text-slate-800 block">Pharmacopeia Grade</span>
+                                    Pure Natural Cotton
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md text-[10px] font-bold">
+                                    <i class="fas fa-flag text-orange-500 mr-1"></i> Make in India
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Quality Attributes Ribbon -->
+    <section class="bg-white border-y border-slate-200 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 text-center">
+                <div class="space-y-1">
+                    <i class="fas fa-shield-alt text-2xl text-emerald-600"></i>
+                    <h5 class="text-xs font-bold text-slate-900">Highest Hygiene</h5>
+                    <p class="text-[11px] text-slate-500">Untouched Process</p>
+                </div>
+                <div class="space-y-1">
+                    <i class="fas fa-feather-alt text-2xl text-teal-600"></i>
+                    <h5 class="text-xs font-bold text-slate-900">Feather Soft</h5>
+                    <p class="text-[11px] text-slate-500">Zero Skin Irritation</p>
+                </div>
+                <div class="space-y-1">
+                    <i class="fas fa-wind text-2xl text-sky-600"></i>
+                    <h5 class="text-xs font-bold text-slate-900">Superior Breathability</h5>
+                    <p class="text-[11px] text-slate-500">High Air Diffusion</p>
+                </div>
+                <div class="space-y-1">
+                    <i class="fas fa-robot text-2xl text-indigo-600"></i>
+                    <h5 class="text-xs font-bold text-slate-900">Fully Automated</h5>
+                    <p class="text-[11px] text-slate-500">Uniform Thickness</p>
+                </div>
+                <div class="space-y-1">
+                    <i class="fas fa-ban text-2xl text-rose-500"></i>
+                    <h5 class="text-xs font-bold text-slate-900">Chlorine Free</h5>
+                    <p class="text-[11px] text-slate-500">Eco Bleached</p>
+                </div>
+                <div class="space-y-1">
+                    <i class="fas fa-history text-2xl text-emerald-600"></i>
+                    <h5 class="text-xs font-bold text-slate-900">36 Months Expiry</h5>
+                    <p class="text-[11px] text-slate-500">Extended Shelf Life</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product & Variant Interactive Showcase -->
+    <section id="features" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-full">
+                    Surgical Grade Quality
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-pharma-navy mt-4 tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                    Engineered for Clinical Superiority & Daily Care
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3">
+                    Available in versatile sizes ranging from 100g travel rolls to 1000g hospital bulk packs, designed for every healthcare requirement.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Left: Interactive Variant Selector & Specs -->
+                <div class="lg:col-span-7 bg-white p-8 rounded-3xl shadow-sm border border-slate-200 space-y-6">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Product Variant Selection</span>
+                        <h3 class="text-2xl font-bold text-slate-900 mt-1">Bpair Absorbent Cotton Roll</h3>
+                        <p class="text-sm text-slate-500 mt-1">Select packaging net weight to inspect technical specifications and price:</p>
+                    </div>
+
+                    <!-- Variant Pills (Populated by JS) -->
+                    <div id="variant-pills" class="flex flex-wrap gap-2.5 pt-2">
+                        <!-- Populated via app.js -->
+                    </div>
+
+                    <!-- Price & Stock Indicator -->
+                    <div class="flex items-center justify-between bg-emerald-50/70 p-5 rounded-2xl border border-emerald-200">
+                        <div>
+                            <div class="text-xs font-bold text-emerald-800 uppercase">Wholesale Base Rate</div>
+                            <div class="flex items-baseline space-x-2 mt-0.5">
+                                <span id="spotlight-price" class="text-3xl font-extrabold text-emerald-700">₹200.00</span>
+                                <span class="text-xs text-slate-400">/ unit</span>
+                                <span class="text-xs text-slate-400 line-through">MRP: <span id="spotlight-mrp">₹245.00</span></span>
+                            </div>
+                        </div>
+                        <button class="btn-open-sample bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                            <i class="fas fa-box-open mr-1"></i> Request Sample
+                        </button>
+                    </div>
+
+                    <!-- Specifications Table -->
+                    <div>
+                        <h4 class="text-sm font-bold text-slate-800 mb-3 flex items-center">
+                            <i class="fas fa-microscope text-emerald-600 mr-2"></i> Pharmacopeia Compliance & Technical Data
+                        </h4>
+                        <div id="specs-list" class="space-y-1">
+                            <!-- Populated via app.js -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Absorbency Benchmark & Key Feature Highlights -->
+                <div class="lg:col-span-5 space-y-6">
+                    <!-- High Absorption Metric Card -->
+                    <div class="bg-pharma-navy text-white p-7 rounded-3xl shadow-lg border border-slate-700 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold tracking-wider uppercase text-emerald-400">Quality Benchmark</span>
+                            <span class="px-2.5 py-1 bg-emerald-500/20 text-emerald-300 text-xs font-bold rounded-lg">IP / BP Tested</span>
+                        </div>
+                        <h4 class="text-xl font-bold">Liquid Sinking Speed < 3.0 Seconds</h4>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Bpair cotton rolls exhibit high capillary action, sinking and completely saturating in sterile saline in under 2.8 seconds compared to industry threshold of 10 seconds.
+                        </p>
+                        
+                        <div class="space-y-2 pt-2">
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="text-emerald-300">Bpair Absorbent Cotton</span>
+                                    <span>2.5s (Instant)</span>
+                                </div>
+                                <div class="w-full h-2.5 bg-slate-700 rounded-full overflow-hidden">
+                                    <div class="bg-gradient-to-r from-emerald-400 to-teal-300 h-full rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="text-slate-400">Standard Market Cotton</span>
+                                    <span class="text-slate-400">8.5s</span>
+                                </div>
+                                <div class="w-full h-2.5 bg-slate-700 rounded-full overflow-hidden">
+                                    <div class="bg-slate-500 h-full rounded-full" style="width: 45%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Caution & Proper Handling Box (From packaging design) -->
+                    <div class="bg-amber-50 border border-amber-200 p-6 rounded-3xl">
+                        <h4 class="text-sm font-bold text-amber-950 flex items-center mb-3">
+                            <i class="fas fa-exclamation-triangle text-amber-600 mr-2 text-base"></i> Official Handling & Storage Guidelines
+                        </h4>
+                        <ul class="space-y-2 text-xs text-amber-900 font-medium">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-0.5"></i>
+                                <span><strong>Sterilize before use:</strong> For surgical and invasive procedures, autoclave or sterilize as appropriate.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-0.5"></i>
+                                <span><strong>Storage:</strong> Store in a cool, dry, and dust-free clinical environment.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-0.5"></i>
+                                <span><strong>Protection:</strong> Keep away from direct sunlight, open moisture, and heat.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-Sector Applications Grid (5 Icons from Packaging) -->
+    <section id="applications" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-full">
+                    Versatile Healthcare Applications
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-pharma-navy mt-4 tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                    Tailored for Every Clinical & Domestic Need
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3">
+                    As featured on the official Bpair packaging, our absorbent cotton is formulated for multiple clinical and cosmetic verticals.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                
+                <!-- Baby Care -->
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-500 hover:shadow-xl transition-all duration-300 group text-center space-y-3">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Baby Care</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Feather soft, non-linting fibers for gentle cleansing of newborn skin, diaper changes, and facial wiping.
+                    </p>
+                </div>
+
+                <!-- Hospitals -->
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-500 hover:shadow-xl transition-all duration-300 group text-center space-y-3">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Hospitals & Surgery</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        High retention surgical padding, wound cleaning, antiseptic swab application, and post-op care.
+                    </p>
+                </div>
+
+                <!-- Female Care -->
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-500 hover:shadow-xl transition-all duration-300 group text-center space-y-3">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fas fa-venus"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Female Hygiene</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        100% natural, chlorine-free breathable cotton for intimate hygiene and postpartum comfort.
+                    </p>
+                </div>
+
+                <!-- Beauty Care -->
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-500 hover:shadow-xl transition-all duration-300 group text-center space-y-3">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-pink-100 text-pink-700 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Beauty & Salon</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Toner application, delicate makeup removal, nail care, and luxury facial aesthetic procedures.
+                    </p>
+                </div>
+
+                <!-- First Aid -->
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 hover:border-emerald-500 hover:shadow-xl transition-all duration-300 group text-center space-y-3">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center text-2xl group-hover:scale-110 transition">
+                        <i class="fas fa-briefcase-medical"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">First Aid Kits</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Immediate hemorrhage control, emergency wound padding, and antiseptic application for kits.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ML Smart Product & Needle Gauge Advisor -->
+    <section id="ml-advisor" class="py-20 bg-gradient-to-b from-slate-50 to-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 border border-indigo-200 px-3.5 py-1.5 rounded-full inline-flex items-center">
+                    <i class="fas fa-brain mr-1.5"></i> Machine Learning Powered
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-pharma-navy mt-4 tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                    Smart Clinical Product & Needle Gauge Advisor
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-3">
+                    Tell our scikit-learn Random Forest advisor your clinical use case and monthly volume—get the exact Bpair Cotton or PRO Syringe SKU, needle gauge, and pack size.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Input Form -->
+                <div class="lg:col-span-5 bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-5">
+                    <form id="ml-advisor-form" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Primary Clinical Use Case</label>
+                            <select id="ml-use-case" class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none">
+                                <option value="vaccination">Vaccination & Immunization Drives</option>
+                                <option value="pediatric">Pediatric / Delicate Dosing</option>
+                                <option value="general_injection">General Hospital / OPD Injections</option>
+                                <option value="iv_flush">IV Cannula Flushing & Reconstitution</option>
+                                <option value="blood_draw">High-Volume Blood Draw / Irrigation</option>
+                                <option value="wound_dressing">Surgical Wound Dressing & Care</option>
+                                <option value="lab_swab">Diagnostic Lab / ER Swabs (Zigzag)</option>
+                                <option value="baby_beauty">Baby Care, Salon & First Aid</option>
+                            </select>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Buyer Type</label>
+                                <select id="ml-buyer-type" class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none">
+                                    <option value="hospital">Hospital / Medical Center</option>
+                                    <option value="clinic">Doctor Clinic / Lab</option>
+                                    <option value="distributor">Wholesale Distributor</option>
+                                    <option value="pharmacy">Pharmacy / Chemist</option>
+                                    <option value="export">Export Container Buyer</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Priority</label>
+                                <select id="ml-priority" class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none">
+                                    <option value="safety">Clinical Safety & Comfort</option>
+                                    <option value="quality">Highest Purity / IP-BP</option>
+                                    <option value="cost">Lowest Unit Cost (Bulk)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Estimated Monthly Units</label>
+                            <input type="number" id="ml-monthly-units" min="1" value="5000" class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm bg-slate-50 focus:border-indigo-500 focus:outline-none font-semibold">
+                        </div>
+
+                        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 rounded-xl shadow-lg shadow-indigo-500/20 transition text-sm flex items-center justify-center">
+                            <i class="fas fa-magic mr-2"></i> Run ML Recommendation
+                        </button>
+                    </form>
+                </div>
+
+                <!-- ML Result Panel -->
+                <div class="lg:col-span-7 bg-gradient-to-br from-pharma-navy via-slate-900 to-indigo-950 text-white p-8 rounded-3xl border border-indigo-500/30 shadow-xl flex flex-col justify-between">
+                    <div id="ml-advisor-result" class="space-y-5">
+                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">ML Recommended SKU</span>
+                                <h3 id="ml-rec-name" class="text-2xl font-extrabold text-white mt-1">5ml Disposable Syringe</h3>
+                                <p id="ml-rec-variant" class="text-xs text-emerald-300 font-semibold mt-0.5">With Needle (Blister Pack)</p>
+                            </div>
+                            <span id="ml-rec-confidence" class="px-3.5 py-1.5 bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold rounded-full">
+                                94.0% ML Match
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                            <div class="bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+                                <span class="text-slate-400 block">Needle / Layer Spec</span>
+                                <strong id="ml-rec-gauge" class="text-white text-sm mt-0.5 block">21G / 22G Precision</strong>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+                                <span class="text-slate-400 block">Mount / Structure</span>
+                                <strong id="ml-rec-luer" class="text-white text-sm mt-0.5 block">Luer Lock</strong>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 p-3.5 rounded-2xl">
+                                <span class="text-slate-400 block">Base Unit Rate</span>
+                                <strong id="ml-rec-price" class="text-emerald-400 text-sm mt-0.5 block">₹4.50 / unit</strong>
+                            </div>
+                        </div>
+
+                        <div class="bg-white/5 border border-white/10 p-4 rounded-2xl text-xs space-y-1.5">
+                            <p class="text-indigo-200 font-semibold"><i class="fas fa-box mr-1.5"></i> <span id="ml-rec-pack">100 Pcs/Inner Box • 2,000 Pcs/Outer Box</span></p>
+                            <p id="ml-rec-rationale" class="text-slate-300 leading-relaxed">Designed for IV cannula flushing, drug reconstitution, and mid-volume hospital ward procedures.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-5 mt-5 border-t border-white/10 flex flex-col sm:flex-row gap-3">
+                        <a href="#calculator" id="btn-apply-ml-quote" class="flex-1 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold py-3 px-5 rounded-xl text-xs text-center transition flex items-center justify-center">
+                            <i class="fas fa-calculator mr-2"></i> Load Into Bulk Quote Calculator
+                        </a>
+                        <button type="button" class="btn-open-sample bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-5 rounded-xl text-xs transition">
+                            Request Free Sample
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instant B2B Bulk Quotation & Logistics Calculator -->
+    <section id="calculator" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-950/80 border border-emerald-700/50 px-3.5 py-1.5 rounded-full">
+                    Real-Time B2B Procurement
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                    Instant Bulk Quote & Wholesale Discount Engine
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base mt-3">
+                    Get transparent institutional volume pricing, GST slabs, and direct freight estimates directly calculated from our Kolhapur manufacturing plant.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                
+                <!-- Left Input Controls -->
+                <div class="lg:col-span-6 bg-slate-800/90 backdrop-blur-md p-8 rounded-3xl border border-slate-700 space-y-5">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Select Product & Roll Weight</label>
+                        <select id="calc-product" class="w-full bg-slate-900 border border-slate-600 text-white rounded-xl px-4 py-3 text-sm focus:border-emerald-500 focus:outline-none">
+                            <!-- Populated dynamically via JS -->
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Order Quantity (Units)</label>
+                            <input type="number" id="calc-qty" min="1" value="100" class="w-full bg-slate-900 border border-slate-600 text-white rounded-xl px-4 py-3 text-sm focus:border-emerald-500 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Buyer Type</label>
+                            <select id="calc-buyer-type" class="w-full bg-slate-900 border border-slate-600 text-white rounded-xl px-4 py-3 text-sm focus:border-emerald-500 focus:outline-none">
+                                <option value="Distributor">Authorized Stockist / Distributor</option>
+                                <option value="Hospital">Hospital / Medical Center</option>
+                                <option value="Clinic">Clinic / Diagnostic Center</option>
+                                <option value="Retailer">Pharmacy / Retail Chemist</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Destination State</label>
+                        <select id="calc-state" class="w-full bg-slate-900 border border-slate-600 text-white rounded-xl px-4 py-3 text-sm focus:border-emerald-500 focus:outline-none">
+                            <option value="Maharashtra">Maharashtra (Local Freight Discount)</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Delhi">Delhi NCR</option>
+                            <option value="Other">All Other States (National Express)</option>
+                        </select>
+                    </div>
+
+                    <div class="p-4 bg-slate-900/80 rounded-2xl border border-slate-700/60 text-xs text-slate-400 space-y-1">
+                        <p><i class="fas fa-truck text-emerald-400 mr-1.5"></i> Orders ≥ 200 units qualify for <strong>100% Free Doorstep Freight</strong>.</p>
+                        <p><i class="fas fa-receipt text-emerald-400 mr-1.5"></i> Formal GST Invoice with HSN code 3005 provided with all shipments.</p>
+                    </div>
+                </div>
+
+                <!-- Right Live Quotation Card -->
+                <div class="lg:col-span-6 bg-gradient-to-br from-emerald-950 via-slate-900 to-pharma-navy p-8 rounded-3xl border-2 border-emerald-500/40 shadow-2xl space-y-6">
+                    <div class="flex justify-between items-center pb-4 border-b border-emerald-500/20">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest">Instant Quotation Breakdown</span>
+                            <h3 class="text-xl font-bold text-white mt-0.5">Sammaynay Commercial Offer</h3>
+                        </div>
+                        <span id="res-discount-badge" class="px-3.5 py-1.5 bg-emerald-500 text-slate-950 font-black text-xs rounded-full uppercase">
+                            14% OFF
+                        </span>
+                    </div>
+
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between text-slate-300">
+                            <span>Discounted Unit Price:</span>
+                            <span id="res-unit-price" class="font-bold text-white">₹172.00</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>Subtotal (Net):</span>
+                            <span id="res-subtotal" class="font-bold text-white">₹17,200.00</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <span>GST (5% Medical HSN 3005):</span>
+                            <span id="res-gst" class="font-semibold text-slate-300">₹860.00</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300">
+                            <div>
+                                <span>Freight & Insurance:</span>
+                                <div id="res-freight-note" class="text-[11px] text-emerald-400">Standard dispatch</div>
+                            </div>
+                            <span id="res-freight" class="font-semibold text-white">FREE</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-emerald-500/30">
+                        <div class="flex justify-between items-baseline">
+                            <span class="text-base font-bold text-slate-200">Total Net Amount:</span>
+                            <span id="res-grand-total" class="text-3xl font-extrabold text-emerald-400">₹18,060.00</span>
+                        </div>
+                        <p id="res-savings" class="text-xs font-semibold text-emerald-300 mt-1">You save ₹2,800.00 with bulk wholesale slab!</p>
+                    </div>
+
+                    <div class="pt-2">
+                        <button class="btn-open-sample w-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold py-3.5 rounded-xl transition shadow-lg shadow-emerald-500/20 text-sm flex items-center justify-center">
+                            <i class="fas fa-file-invoice mr-2"></i> Book Official Order / Proforma Invoice
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Batch Authenticity Verification Tool -->
+    <section id="verifier" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <div class="inline-flex items-center space-x-2 bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-full text-xs font-bold text-emerald-700 mb-3">
+                    <i class="fas fa-shield-check text-emerald-600"></i>
+                    <span>Central Quality Control System</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-pharma-navy tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                    Verify Your Bpair Packaging Batch Online
+                </h2>
+                <p class="text-slate-600 text-sm mt-3">
+                    Enter the Batch Number printed on the back panel of your Bpair Absorbent Cotton roll to inspect genuine manufacturing dates, QC certificates, and sterilization test records.
+                </p>
+            </div>
+
+            <div class="max-w-2xl mx-auto">
+                <form id="batch-verify-form" class="flex flex-col sm:flex-row gap-3">
+                    <div class="relative flex-grow">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                            <i class="fas fa-barcode text-lg"></i>
+                        </div>
+                        <input type="text" id="batch-input" placeholder="e.g. SP-2026-B01 or SP-DEMO-99" value="SP-2026-B01" class="w-full pl-11 pr-4 py-4 rounded-2xl border-2 border-slate-200 focus:border-emerald-500 focus:outline-none text-sm font-semibold text-slate-800 bg-slate-50 uppercase">
+                    </div>
+                    <button type="submit" class="bg-pharma-navy hover:bg-slate-900 text-white font-bold px-8 py-4 rounded-2xl transition shadow-md text-sm flex items-center justify-center whitespace-nowrap">
+                        <i class="fas fa-search mr-2 text-emerald-400"></i> Verify Authenticity
+                    </button>
+                </form>
+
+                <div class="text-center mt-3 text-xs text-slate-400">
+                    Try sample test batches: <button type="button" onclick="document.getElementById('batch-input').value='SP-2026-B01'" class="text-emerald-600 font-semibold underline">SP-2026-B01</button>, <button type="button" onclick="document.getElementById('batch-input').value='SP-2026-B02'" class="text-emerald-600 font-semibold underline">SP-2026-B02</button>, <button type="button" onclick="document.getElementById('batch-input').value='SP-2026-B03'" class="text-emerald-600 font-semibold underline">SP-2026-B03</button>
+                </div>
+
+                <!-- Verification Result Box -->
+                <div id="batch-result" class="mt-6">
+                    <!-- Populated dynamically via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing Facility & Company Profile Section -->
+    <section id="about" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Facility Narrative -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-emerald-600 bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-full">
+                        Manufacturing Infrastructure
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-pharma-navy tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                        State-of-the-Art Production at Kagal 5 Star MIDC, Kolhapur
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        <strong>SAMMAYNAY PHARMA PVT LTD</strong> operates a cutting-edge medical cotton manufacturing facility situated in the industrial hub of Kagal 5 Star MIDC, Kolhapur. Equipped with high-speed automated carding, hydroentangling, and dust-free packaging lines, we enforce stringent quality audits from raw organic cotton bales to finished sterile-ready rolls.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 bg-white rounded-2xl border border-slate-200 space-y-1">
+                            <div class="text-emerald-600 font-bold text-sm flex items-center">
+                                <i class="fas fa-microchip mr-2"></i> Automated Processing
+                            </div>
+                            <p class="text-xs text-slate-500">Zero manual contact during fiber cleaning, carding, and rolling.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl border border-slate-200 space-y-1">
+                            <div class="text-emerald-600 font-bold text-sm flex items-center">
+                                <i class="fas fa-award mr-2"></i> Pharmacopeia Compliant
+                            </div>
+                            <p class="text-xs text-slate-500">Regularly audited to meet IP, BP, and international purity thresholds.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-600">
+                        <div>
+                            <span class="font-bold text-slate-800 block text-sm">Industrial Unit Address:</span>
+                            Kagal MIDC Rd, Kagal 5 Star MIDC Industrial Area, Opposite Unichem Laboratories, Talandage, Kolhapur, Maharashtra 416236.
+                        </div>
+                        <a href="https://maps.google.com/?q=Kagal+MIDC+Kolhapur" target="_blank" class="px-4 py-2 bg-slate-100 hover:bg-emerald-600 hover:text-white rounded-xl font-bold transition whitespace-nowrap">
+                            <i class="fas fa-directions mr-1"></i> View on Map
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact & B2B Inquiry Box -->
+                <div id="contact" class="lg:col-span-5 bg-white p-8 rounded-3xl shadow-lg border border-slate-200 space-y-5">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Institutional & Distributorship</span>
+                        <h3 class="text-2xl font-bold text-slate-900 mt-1">Get in Touch with Sales</h3>
+                        <p class="text-xs text-slate-500 mt-1">Direct inquiries for hospital tenders, pharmacy supply & regional dealership.</p>
+                    </div>
+
+                    <form id="b2b-inquiry-form" class="space-y-3.5">
+                        <div>
+                            <input type="text" id="inq-name" required placeholder="Your Full Name / Contact Person" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <input type="email" id="inq-email" required placeholder="Official Email" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                            <input type="tel" id="inq-phone" required placeholder="Phone Number" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <input type="text" id="inq-org" placeholder="Hospital / Firm Name" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                            <select id="inq-interest" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                                <option value="Hospital Supply">Hospital Supply</option>
+                                <option value="Dealership">Authorized Distributorship</option>
+                                <option value="Export">Export Inquiry</option>
+                                <option value="Custom Packaging">OEM / Custom Packing</option>
+                            </select>
+                        </div>
+                        <div>
+                            <input type="text" id="inq-subject" required placeholder="Subject / Requirement Brief" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                        </div>
+                        <div>
+                            <textarea id="inq-message" rows="3" required placeholder="Estimated monthly quantity, target city, or specific technical questions..." class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl transition shadow-md text-sm flex items-center justify-center">
+                            Send Message to Sales Division <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pharma-navy text-slate-400 text-xs py-14 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <div class="text-xl font-extrabold text-white" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                        Sammaynay <span class="text-xs text-emerald-400 font-semibold uppercase">PHARMA</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Manufacturers of Bpair Absorbent Cotton. Setting benchmark standards in medical grade, 100% natural, chlorine-free organic cotton rolls across India.
+                    </p>
+                    <div class="flex items-center space-x-3 text-slate-300 pt-2">
+                        <span class="px-2.5 py-1 bg-white/10 rounded-md text-[10px] font-bold text-white">
+                            <i class="fas fa-award text-emerald-400 mr-1"></i> ISO Standards
+                        </span>
+                        <span class="px-2.5 py-1 bg-white/10 rounded-md text-[10px] font-bold text-white">
+                            <i class="fas fa-shield-alt text-sky-400 mr-1"></i> IP/BP Pharmacopeia
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div class="space-y-3">
+                    <h5 class="text-white font-bold uppercase tracking-wider text-xs">Product Portfolio</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#features" class="hover:text-emerald-400 transition">Bpair Cotton Roll (100g to 1000g)</a></li>
+                        <li><a href="#features" class="hover:text-emerald-400 transition">Zigzag Pleated Medical Cotton</a></li>
+                        <li><a href="#features" class="hover:text-emerald-400 transition">Sterile High-Density Cotton Balls</a></li>
+                        <li><a href="#calculator" class="hover:text-emerald-400 transition">Institutional Bulk Price Quotations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Manufacturing Plant Details (From packaging) -->
+                <div class="space-y-3">
+                    <h5 class="text-white font-bold uppercase tracking-wider text-xs">Manufacturing Unit</h5>
+                    <p class="text-slate-300 leading-relaxed">
+                        <strong>SAMMAYNAY PHARMA PVT LTD</strong><br>
+                        Kagal MIDC Rd, Kagal 5 Star MIDC Industrial Area,<br>
+                        Opposite Unichem Laboratories,<br>
+                        Talandage, Kolhapur, Maharashtra - 416236
+                    </p>
+                </div>
+
+                <!-- Direct Contacts -->
+                <div class="space-y-3">
+                    <h5 class="text-white font-bold uppercase tracking-wider text-xs">Direct Support</h5>
+                    <div class="space-y-2">
+                        <p class="text-slate-300 flex items-center">
+                            <i class="fas fa-phone-alt text-emerald-400 mr-2"></i> +91 9627171111
+                        </p>
+                        <p class="text-slate-300 flex items-center">
+                            <i class="fas fa-envelope text-emerald-400 mr-2"></i> samaynay.india@gmail.com
+                        </p>
+                        <p class="text-slate-400 text-[11px]">
+                            Available Monday - Saturday: 9:00 AM - 7:00 PM IST
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 space-y-2 sm:space-y-0">
+                <p>&copy; 2026 Sammaynay Pharma Pvt Ltd. All rights reserved. Bpair is a registered product trademark.</p>
+                <div class="flex space-x-4">
+                    <a href="/admin" class="hover:text-emerald-400 transition">Admin Dashboard</a>
+                    <a href="#verifier" class="hover:text-emerald-400 transition">Batch Registry</a>
+                    <a href="#calculator" class="hover:text-emerald-400 transition">Quote Tool</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FREE SAMPLE & DIRECT ORDER MODAL -->
+    <div id="sample-modal" class="modal fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/80 backdrop-blur-sm">
+        <div class="modal-content bg-white w-full max-w-xl rounded-3xl shadow-2xl border border-slate-200 overflow-hidden max-h-[90vh] flex flex-col">
+            <!-- Modal Header -->
+            <div class="bg-pharma-navy text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                    <h3 class="font-bold text-base">Request Free Hospital Sample / Order</h3>
+                    <p class="text-xs text-slate-300">Fast-tracked dispatch from Kolhapur facility</p>
+                </div>
+                <button id="btn-close-sample" class="text-slate-400 hover:text-white text-xl">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Modal Form Body -->
+            <form id="sample-order-form" class="p-6 overflow-y-auto space-y-4 text-sm">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Request Type</label>
+                    <select id="form-order-type" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                        <option value="Sample">Free Evaluation Sample Kit (Hospitals / Clinics / Doctors)</option>
+                        <option value="Wholesale">Direct Wholesale / Bulk Order</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Contact Person Name *</label>
+                        <input type="text" id="form-name" required placeholder="e.g. Dr. Rajesh Sharma" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Phone Number *</label>
+                        <input type="tel" id="form-phone" required placeholder="+91 98XXXXXXXX" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Organization / Hospital Name</label>
+                        <input type="text" id="form-org" placeholder="City Care Clinic" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Organization Type</label>
+                        <select id="form-org-type" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                            <option value="Hospital">Hospital / Nursing Home</option>
+                            <option value="Clinic">Doctor's Clinic</option>
+                            <option value="Diagnostic">Diagnostic Center</option>
+                            <option value="Distributor">Pharma Distributor</option>
+                            <option value="Pharmacy">Chemist & Pharmacy</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Email Address *</label>
+                    <input type="email" id="form-email" required placeholder="doctor@hospital.org" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div class="sm:col-span-2">
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Select Product Specification</label>
+                        <select id="sample-product" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50">
+                            <!-- Populated via JS -->
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Quantity</label>
+                        <input type="number" id="form-qty" min="1" value="1" class="w-full border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:border-emerald-500 focus:outline-none">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Delivery Address *</label>
+                    <textarea id="form-address" required rows="2" placeholder="Street address, building, landmark" class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:border-emerald-500 focus:outline-none"></textarea>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">City *</label>
+                        <input type="text" id="form-city" required placeholder="Kolhapur" class="w-full border border-slate-200 rounded-xl px-3 py-2 text-xs focus:border-emerald-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">State *</label>
+                        <input type="text" id="form-state" required placeholder="Maharashtra" class="w-full border border-slate-200 rounded-xl px-3 py-2 text-xs focus:border-emerald-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Pincode *</label>
+                        <input type="text" id="form-pin" required placeholder="416001" class="w-full border border-slate-200 rounded-xl px-3 py-2 text-xs focus:border-emerald-500 focus:outline-none">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Special Notes / Tender Requirements</label>
+                    <input type="text" id="form-notes" placeholder="Optional notes for our logistics team..." class="w-full border border-slate-200 rounded-xl px-3.5 py-2 text-xs focus:border-emerald-500 focus:outline-none">
+                </div>
+
+                <div class="pt-3">
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center">
+                        Submit Official Request <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- TRACK ORDER MODAL -->
+    <div id="track-modal" class="modal fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/80 backdrop-blur-sm">
+        <div class="modal-content bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-pharma-navy text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                    <h3 class="font-bold text-base">Track Order or Sample Status</h3>
+                    <p class="text-xs text-slate-300">Instant real-time shipment status</p>
+                </div>
+                <button id="btn-close-track" class="text-slate-400 hover:text-white text-xl">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="p-6">
+                <form id="track-form" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Tracking ID or Registered Phone</label>
+                        <input type="text" id="track-input" required placeholder="e.g. SMP-849201 or +91 9845012345" class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:border-emerald-500 focus:outline-none bg-slate-50 font-mono">
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl transition text-sm">
+                        <i class="fas fa-search mr-1.5"></i> Check Status
+                    </button>
+                </form>
+
+                <div id="track-result" class="hidden mt-4">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Script -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
